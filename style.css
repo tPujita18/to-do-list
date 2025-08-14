@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f7f9;
+  text-align: center;
+  background-image: url("https://wallpapercave.com/wp/wp6135011.jpg");
+}
+
+.container {
+  margin: 50px auto;
+  width: 300px;
+  background: rgb(194, 138, 247);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input {
+  width: 70%;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  background: #f0b2f6;
+  padding: 10px;
+  border-radius: 5px;
+  position: relative;
+}
+
+li .delete {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: rgb(250, 119, 80);
+}
